@@ -229,6 +229,7 @@ leet/hard/median-two-sorted-arrays
 | ------- |
 | [0001-two-sum](https://github.com/tomchaccom/algo-study/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/sungjaep11/algo-study/tree/master/0066-plus-one) |
+| [0704-binary-search](https://github.com/tomchaccom/algo-study/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/tomchaccom/algo-study/tree/master/0733-flood-fill) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/tomchaccom/algo-study/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/tomchaccom/algo-study/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
@@ -280,4 +281,8 @@ leet/hard/median-two-sorted-arrays
 |  |
 | ------- |
 | [0733-flood-fill](https://github.com/tomchaccom/algo-study/tree/master/0733-flood-fill) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/tomchaccom/algo-study/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
