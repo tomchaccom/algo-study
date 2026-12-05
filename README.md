@@ -229,6 +229,7 @@ leet/hard/median-two-sorted-arrays
 | ------- |
 | [0001-two-sum](https://github.com/tomchaccom/algo-study/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/sungjaep11/algo-study/tree/master/0066-plus-one) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/tomchaccom/algo-study/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0704-binary-search](https://github.com/tomchaccom/algo-study/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/tomchaccom/algo-study/tree/master/0733-flood-fill) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/tomchaccom/algo-study/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -284,5 +285,6 @@ leet/hard/median-two-sorted-arrays
 ## Binary Search
 |  |
 | ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/tomchaccom/algo-study/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0704-binary-search](https://github.com/tomchaccom/algo-study/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
